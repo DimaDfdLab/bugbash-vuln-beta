@@ -1,0 +1,4 @@
+django==2.0
+paramiko==2.4.0
+cryptography==2.3
+pillow==5.0.0
